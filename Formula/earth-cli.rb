@@ -10,25 +10,25 @@ class EarthCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/oscarhugopaz/earth-cli/releases/download/v0.6.0/earth-cli_0.6.0_darwin_arm64.tar.gz"
-      sha256 "619474f4249f9e96c48a788fe68593b5ea57d702246f1916f92d5ae81c84678d"
+      url "https://github.com/oscarhugopaz/earth-cli/releases/download/v0.6.1/earth-cli_0.6.1_darwin_arm64.tar.gz"
+      sha256 "004b65b7588f3f54ddf241c53fd3a8eba5278fcda7971aed07218ee325dfe4b7"
     end
 
     on_intel do
-      url "https://github.com/oscarhugopaz/earth-cli/releases/download/v0.6.0/earth-cli_0.6.0_darwin_amd64.tar.gz"
-      sha256 "5d3b1143c0adfb0ad422fb1f381cb92018b40cfb9e650f4345e424c520bb34f7"
+      url "https://github.com/oscarhugopaz/earth-cli/releases/download/v0.6.1/earth-cli_0.6.1_darwin_amd64.tar.gz"
+      sha256 "fb8a6e973d1de8d466f51dd616f5efa3b2ca2cbe27c56ac0326c150501a89589"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/oscarhugopaz/earth-cli/releases/download/v0.6.0/earth-cli_0.6.0_linux_arm64.tar.gz"
-      sha256 "2dce7e62a84322c62e2862de9623dd4f18259acfa717c8b29d0f090610cd1ee6"
+      url "https://github.com/oscarhugopaz/earth-cli/releases/download/v0.6.1/earth-cli_0.6.1_linux_arm64.tar.gz"
+      sha256 "ed6aee23fcfe0d87627c36625d55c7ebe1f6c228d7c58e343a0473ba35798b92"
     end
 
     on_intel do
-      url "https://github.com/oscarhugopaz/earth-cli/releases/download/v0.6.0/earth-cli_0.6.0_linux_amd64.tar.gz"
-      sha256 "fbf4715af98a766729aeb92ce622083b6ca58fbbe99ce61fb73178617a92217d"
+      url "https://github.com/oscarhugopaz/earth-cli/releases/download/v0.6.1/earth-cli_0.6.1_linux_amd64.tar.gz"
+      sha256 "945393e542f0554cf859831b498a883864135af476aa725c23144d840ef52f06"
     end
   end
 
