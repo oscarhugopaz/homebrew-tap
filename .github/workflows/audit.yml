@@ -22,6 +22,8 @@ jobs:
         # instead. The repo is named `homebrew-tap`, so the public tap
         # name is `oscarhugopaz/tap`.
         run: brew tap oscarhugopaz/tap .
+      - name: Trust local tap
+        run: brew trust oscarhugopaz/tap
       - name: Audit formulae
         run: |
           brew audit --strict --new --online oscarhugopaz/tap/mainwp-cli

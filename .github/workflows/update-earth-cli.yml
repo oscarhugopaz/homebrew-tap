@@ -180,6 +180,7 @@ jobs:
           ruby -c Formula/earth-cli.rb
           brew style Formula/earth-cli.rb
           brew tap oscarhugopaz/tap .
+          brew trust oscarhugopaz/tap
           cp Formula/earth-cli.rb "$(brew --repository oscarhugopaz/tap)/Formula/earth-cli.rb"
           brew audit --strict --online oscarhugopaz/tap/earth-cli
           brew install oscarhugopaz/tap/earth-cli
