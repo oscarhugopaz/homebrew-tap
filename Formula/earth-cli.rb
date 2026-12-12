@@ -38,15 +38,15 @@ class EarthCli < Formula
   end
 
   post_install_steps do
-    run "earth", args:         ["skill", "install", "--global", "--all", "--force"],
+    run "earth", args:         ["skill", "install", "--global", "--force"],
                  must_succeed: false
   end
 
   def caveats
     <<~EOS
-      The Earth agent skill was installed globally (~/.agents, ~/.claude,
-      ~/.hermes). Refresh it any time with:
-        earth skill install --global --all --force
+      The Earth agent skill was installed globally (~/.agents/skills/earth).
+      Refresh it any time with:
+        earth skill install --global --force
     EOS
   end
 
