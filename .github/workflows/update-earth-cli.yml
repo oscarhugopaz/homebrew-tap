@@ -147,6 +147,19 @@ jobs:
                 generate_completions_from_executable(bin/"earth", "completion")
               end
 
+              post_install_steps do
+                run "earth", args:         ["skill", "install", "--global", "--all", "--force"],
+                             must_succeed: false
+              end
+
+              def caveats
+                <<~EOS
+                  The Earth agent skill was installed globally (~/.agents, ~/.claude,
+                  ~/.hermes). Refresh it any time with:
+                    earth skill install --global --all --force
+                EOS
+              end
+
               test do
                 assert_match version.to_s, shell_output("\#{bin}/earth version")
                 assert_match "copernicus", shell_output("\#{bin}/earth providers")
