@@ -148,7 +148,7 @@ jobs:
               end
 
               post_install_steps do
-                run "earth", args:         ["skill", "install", "--global", "--force"],
+                run "earth", args:         ["skill", "install", "--force"],
                              must_succeed: false
               end
 
@@ -156,7 +156,7 @@ jobs:
                 <<~EOS
                   The Earth agent skill was installed globally (~/.agents/skills/earth).
                   Refresh it any time with:
-                    earth skill install --global --force
+                    earth skill install --force
                 EOS
               end
 
